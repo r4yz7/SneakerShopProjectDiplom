@@ -1,0 +1,2 @@
+<?php
+define('NOVA_POSHTA_API_KEY', 'YOUR_NOT_SECRET_API_KEY_HERE');

@@ -1,0 +1,15 @@
+# === Visual Studio & C# Junk ===
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.sln.docstates
+
+# === OS Junk ===
+Thumbs.db
+Desktop.ini
+
+# === PHP Secrets ===
+SneakerShopSite/config/db.php
+SneakerShopSite/config/api_config.php
